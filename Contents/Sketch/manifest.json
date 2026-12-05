@@ -1,0 +1,24 @@
+{
+  "author" : "",
+  "commands" : [
+    {
+      "script" : "script.js",
+      "name" : "Chart Studio",
+      "handlers" : {
+        "run" : "onRun"
+      },
+      "identifier" : "com.bohemiancoding.sketch.runscriptidentifier"
+    }
+  ],
+  "menu" : {
+    "title" : "Chart Studio",
+    "items" : [
+      "com.bohemiancoding.sketch.runscriptidentifier"
+    ]
+  },
+  "identifier" : "com.example.sketch.318281fd-2fc5-4828-aeb4-3bdfdf5930d6",
+  "version" : "1.0",
+  "description" : "",
+  "authorEmail" : "",
+  "name" : "Chart Studio"
+}
